@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Assignment 2</title>
+</head>
+
+<body>
+
+    <!-- Q1: Positive number methods -->
+    <script>
+        var num1 = +prompt("Enter a positive number");
+        document.write("Number: " + num1 + "<br>");
+        document.write("Round off: " + Math.round(num1) + "<br>");
+        document.write("Floor: " + Math.floor(num1) + "<br>");
+        document.write("Ceil: " + Math.ceil(num1) + "<br><br>");
+    </script>
+
+
+    <!--  Q2: Negative number methods -->
+    <script>
+        var num2 = +prompt("Enter a negative number");
+        document.write("Number: " + num2 + "<br>");
+        document.write("Round off: " + Math.round(num2) + "<br>");
+        document.write("Floor: " + Math.floor(num2) + "<br>");
+        document.write("Ceil: " + Math.ceil(num2) + "<br><br>");
+    </script>
+
+    <!-- Q3: Absolute value -->
+    <script>
+        var num = +prompt("Enter a number");
+        var result = Math.abs(num);
+        document.write("Absolute value of " + num + " is " + result + "<br><br>");
+    </script>
+
+
+    <!--  Q4: Dice (1–6) -->
+    <script>
+        var dice = Math.floor(Math.random() * 6) + 1;
+
+        document.write("Dice value: " + dice + "<br><br>");
+    </script>
+
+
+    <!--Q5: Coin toss -->
+    <script>
+        var coin = Math.floor(Math.random() * 2);
+
+        if (coin === 0) {
+            document.write("Random coin value: Heads");
+        } else {
+            document.write("Random coin value: Tails" + "<br><br>");
+        }
+    </script>
+
+    <!--  Q6: Random number 1–100 -->
+    <script>
+        var num = Math.floor(Math.random() * 100) + 1;
+
+        document.write("Random number: " + num + "<br><br>");
+    </script>
+
+
+    <!-- Q7: Parse weight -->
+    <script>
+        var weight = prompt("Enter your weight");
+
+        var result = parseFloat(weight);
+
+        document.write("Your weight is: " + result + " kilograms" + "<br><br>");
+    </script>
+
+
+    <!-- Q8: Secret number (1–10) -->
+    <script>
+        var secret = Math.floor(Math.random() * 10) + 1;
+
+        var user = +prompt("Enter number between 1 to 10");
+
+        if (user === secret) {
+            alert("Congratulations! You guessed it right");
+        } else {
+            alert("Try again! Secret number was " + secret );
+        }
+    </script>
+</body>
+
+</html>

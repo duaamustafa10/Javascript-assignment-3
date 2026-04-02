@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Assignment 1</title>
+</head>
+
+<body>
+
+    <!-- Q1: Greet the visitor using full name -->
+    <script>
+
+        var firstName = prompt("Enter your first name:");
+        var lastName = prompt("Enter your last name:");
+
+        var fullName = firstName + " " + lastName;
+
+        alert("Hello " + fullName + "! Welcome.");
+    </script>
+
+    <!-- Q2: Find length of favorite mobile phone model -->
+
+    <script>
+        var mobile = prompt("Enter your favorite mobile phone model");
+
+        document.write("My favorite phone is: " + mobile + "<br>");
+        document.write("Length of string: " + mobile.length + "<br><br>");
+
+    </script>
+
+    <!-- Q3: Find index of 'n' in 'Pakistani' -->
+
+    <script>
+        var word = "Pakistani";
+
+        document.write("String: " + word + "<br>");
+        document.write("Index of 'n': " + word.indexOf("n") + "<br><br>");
+    </script>
+
+    <!-- Q4: Find last index of 'l' in 'Hello World' -->
+    <script>
+        var text = "Hello World";
+
+        document.write("String: " + text + "<br>");
+        document.write("Last index of 'l': " + text.lastIndexOf("l") + "<br><br>");
+    </script>
+
+    <!-- Q5: Character at index 3 -->
+    <script>
+        var str = "Pakistani";
+        document.write("Character at index 3: " + str.charAt(3) + "<br><br>");
+
+    </script>
+
+    <!-- Q6: Concat first and last name -->
+    <script>
+        var firstName = prompt("Enter first name");
+        var lastName = prompt("Enter last name");
+
+        var fullName = firstName + " " + lastName;
+
+        alert("Hello " + fullName);
+    </script>
+
+    <!-- Q7: Replace “Hyderabad” with “Islamabad” in “Hyderabad” -->
+    <script>
+        var city = "Hyderabad";
+        document.write("City: " + city + "<br>");
+        var result = "Islam" + city.slice(5);
+        document.write("After change: " + result + "<br><br>");
+    </script>
+
+    <!--  Q8: Replace all “and” with “&” -->
+    <script>
+        var message = "Ali and Sami are best friends. They play cricket and football together.";
+        var result = message.replace(/and/gi, "&");
+        document.write(result + "<br><br>");
+    </script>
+
+
+    <!-- Q9: Convert string “472” to number and display type -->
+    <script>
+        var str = "472";
+
+        // Before conversion
+        document.write("Value: " + str + "<br>");
+        document.write("Type: " + typeof str + "<br>");
+
+        // Convert to number
+        var num = Number(str);
+
+        // After conversion
+        document.write("Value: " + num + "<br>");
+        document.write("Type: " + typeof num + "<br><br>");
+    </script>
+
+    <!-- Q10: Convert user input to capital letters -->
+    <script>
+        var input = prompt("Enter text");
+        var result = input.toUpperCase();
+        document.write(result);
+    </script>
+
+
+    <!-- Q11: Convert user input to title case -->
+    <script>
+        var input = prompt("Enter text");
+        var result = input[0].toUpperCase() + input.slice(1).toLowerCase();
+        document.write(result);
+    </script>
+
+    <!-- Q12: Remove dot from number and display as string -->
+    <script>
+        var num = 35.36;
+        document.write("Number: " + num + "<br>");
+        var result = num.toString().replace(".", "");
+        document.write("Result: " + result + "<br><br>");
+
+    </script>
+
+    <!-- Q13: Check username for special symbols [@ . , !] -->
+    <!-- <script>
+    var username = prompt("Enter username");
+
+    for (var i = 0; i < username.length; i++) {
+        var code = username.charCodeAt(i);
+
+        if (code === 33 || code === 44 || code === 46 || code === 64) {
+            alert("Invalid username! Please avoid special symbols.");
+            break;
+        }
+    }
+</script> -->
+
+
+    <!-- Q14: Search item in array (case insensitive) -->
+    <script>
+        var A = ["cake", "apple pie", "cookie", "chips", "patties"];
+        var userInput = prompt("Enter item").toLowerCase();
+
+        var found = false;
+
+        for (var i = 0; i < A.length; i++) {
+            if (A[i] === userInput) {
+                found = true;
+                break;
+            }
+        }
+
+        if (found) {
+            alert(userInput + " is available");
+        } else {
+            alert(userInput + " is not available");
+        }
+    </script>
+
+
+    <!-- Q15: Password validation -->
+    <script>
+        var password = prompt("Enter password");
+
+        if (password.length < 6) {
+            alert("Password must be at least 6 characters");
+        } else if (!isNaN(password[0])) {
+            alert("Password should not start with a number");
+        } else if (!/[a-zA-Z]/.test(password) || !/[0-9]/.test(password)) {
+            alert("Password must contain letters and numbers");
+        } else {
+            alert("Valid password");
+        }
+    </script>
+
+
+    <!-- Q17: Display last character of user input -->
+    <script>
+        var input = prompt("Enter text");
+        var lastChar = input.charAt(input.length - 1);
+        document.write("Last character: " + lastChar);
+    </script>
+
+    <!-- Q18: Count number of occurrences of word "the" in the given string -->
+    <script>
+        var text = "The quick brown fox jumps over the lazy dog";
+
+        // Convert to lowercase to make it case-insensitive
+        var lowerText = text.toLowerCase();
+
+        // Split sentence into words
+        var words = lowerText.split(" ");
+
+        var count = 0;
+
+        for (var i = 0; i < words.length; i++) {
+            if (words[i] === "the") {
+                count++;
+            }
+        }
+
+        document.write("Number of occurrences of 'the': " + count);
+    </script>
+
+</body>
+
+</html>

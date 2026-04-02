@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment 4</title>
+</head>
+
+<body>
+    <!-- date and time -->
+    <script>
+        function showDateTime() {
+            document.write(new Date() + "<br><br>");
+        }
+        showDateTime();
+    </script>
+
+    <!-- greet user -->
+    <script>
+        function greetUser() {
+            var first = prompt("Enter first name");
+            var last = prompt("Enter last name");
+
+            alert("Hello " + first + " " + last);
+        }
+        greetUser();
+    </script>
+    <!-- add numbers -->
+    <script>
+        function addNumbers(a, b) {
+            return a + b;
+        }
+
+        var num1 = +prompt("Enter first number");
+        var num2 = +prompt("Enter second number");
+
+        document.write("Sum: " + addNumbers(num1, num2) + "<br><br>");
+    </script>
+
+    <!-- calculater -->
+    <script>
+        function calculator(num1, num2, operator) {
+            if (operator === "+") return num1 + num2;
+            else if (operator === "-") return num1 - num2;
+            else if (operator === "*") return num1 * num2;
+            else if (operator === "/") return num1 / num2;
+            else return "Invalid operator";
+        }
+
+        var n1 = +prompt("Enter first number");
+        var n2 = +prompt("Enter second number");
+        var op = prompt("Enter operator (+ - * /)");
+
+        document.write(calculator(n1, n2, op) + "<br><br>");
+
+    </script>
+
+    <!-- sqaure -->
+    <script>
+        function square(num) {
+            return num * num;
+        }
+
+        document.write(square(5)+"<br><br>");
+    </script>
+
+    <!-- factorial -->
+    <!-- <script>
+        function factorial(n) {
+            var fact = 1;
+            for (var i = 1; i <= n; i++) {
+                fact *= i;
+            }
+            return fact;
+        }
+
+        var num = +prompt("Enter number");
+        document.write(factorial(num) + "<br><br>");
+    </script> -->
+
+    <!-- count -->
+    <script>
+        function count(start, end) {
+            for (var i = start; i <= end; i++) {
+                document.write(i + "<br><br>");
+            }
+        }
+
+        count(1, 10);
+    </script>
+</body>
+
+</html>

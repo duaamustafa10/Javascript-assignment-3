@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment 5</title>
+</head>
+
+<body>
+
+    <!-- power function-->
+
+    <!-- leap year -->
+    <script>
+        function isLeapYear(year) {
+            if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+                document.write("Leap Year");
+            } else {
+                document.write("Not a Leap Year" + "<br><br>");
+            }
+        }
+
+        let year = prompt("Enter a year:");
+        isLeapYear(year);
+        document.write("<br><br>");
+    </script>
+    <!-- Remove vowels -->
+    <script>
+        function removeVowels(sentence) {
+            let result = "";
+
+            for (let i = 0; i < sentence.length; i++) {
+                let ch = sentence[i].toLowerCase();
+
+                if (
+                    ch !== "a" &&
+                    ch !== "e" &&
+                    ch !== "i" &&
+                    ch !== "o" &&
+                    ch !== "u"
+                ) {
+                    result += sentence[i];
+                }
+            }
+
+            document.write("Without vowels: " + result);
+        }
+
+        let text = prompt("Enter a sentence (max 25 characters):");
+        removeVowels(text);
+    </script>
+
+    <!-- Count vowel pairs -->
+    <script>
+        function countVowelPairs(text) {
+            let count = 0;
+
+            text = text.toLowerCase(); // convert to lowercase
+
+            for (let i = 0; i < text.length - 1; i++) {
+                let pair = text[i] + text[i + 1];
+
+                switch (pair) {
+                    case "aa":
+                    case "ae":
+                    case "ai":
+                    case "ao":
+                    case "au":
+                    case "ea":
+                    case "ee":
+                    case "ei":
+                    case "eo":
+                    case "eu":
+                    case "ia":
+                    case "ie":
+                    case "ii":
+                    case "io":
+                    case "iu":
+                    case "oa":
+                    case "oe":
+                    case "oi":
+                    case "oo":
+                    case "ou":
+                    case "ua":
+                    case "ue":
+                    case "ui":
+                    case "uo":
+                    case "uu":
+                        count++;
+                        break;
+                }
+            }
+
+            document.write("Total vowel pairs: " + count + "<br> <br>");
+        }
+
+        // input from keyboard
+        let sentence = prompt("Enter a sentence:");
+        countVowelPairs(sentence);
+    </script>
+
+    <!-- Distance converter -->
+    <script>
+        function toMeters(km) {
+            document.write("Meters: " + (km * 1000) + "<br>");
+        }
+
+        function toFeet(km) {
+            document.write("Feet: " + (km * 3280.84) + "<br>");
+        }
+
+        function toInches(km) {
+            document.write("Inches: " + (km * 39370.1) + "<br>");
+        }
+
+        function toCentimeters(km) {
+            document.write("Centimeters: " + (km * 100000) + "<br><br>");
+        }
+
+        let km = prompt("Enter distance in kilometers:");
+        toMeters(km);
+        toFeet(km);
+        toInches(km);
+        toCentimeters(km);
+
+    </script>
+    <!-- overtime pay -->
+    <script>
+        var hours = +prompt("Enter working hours");
+
+        if (hours > 40) {
+            var overtime = hours - 40;
+            var pay = overtime * 12;
+
+            document.write("Overtime Pay: " + pay);
+        } else {
+            document.write("No overtime" + "<br><br>");
+        }
+    </script>
+
+    <!-- notes -->
+    <script>
+        var amount = +prompt("Enter amount in hundreds");
+
+        var hundreds = Math.floor(amount / 100);
+        var remaining = amount % 100;
+
+        var fifties = Math.floor(remaining / 50);
+        remaining = remaining % 50;
+
+        var tens = Math.floor(remaining / 10);
+
+        document.write("100 notes: " + hundreds + "<br>");
+        document.write("50 notes: " + fifties + "<br>");
+        document.write("10 notes: " + tens + "<br><br>");
+    </script>
+</body>
+
+</html>

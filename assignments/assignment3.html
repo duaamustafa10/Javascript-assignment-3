@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment 3</title>
+</head>
+
+<body>
+
+    <!--  Q1: Current date & time -->
+    <script>
+        var now = new Date();
+        document.write(now + "<br><br>");
+    </script>
+
+
+    <!-- Q2: Current month -->
+    <script>
+        var now = new Date();
+        var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+        document.write("Current Month: " + months[now.getMonth()] + "<br><br>");
+    </script>
+
+
+    <!-- Q3: Day short name -->
+    <script>
+        var now = new Date();
+        var days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        document.write("Today is: " + days[now.getDay()] + "<br><br>");
+    </script>
+
+    <!-- Q4: Weekend check -->
+    <script>
+        var now = new Date();
+        var day = now.getDay();
+
+        var days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+        if (day === 0 || day === 6) {
+            document.write("It's Fun day (" + days[day] + ")<br><br>");
+        } else {
+            document.write("Today is " + days[day] + "<br><br>");
+        }
+    </script>
+
+    <!-- Q5: Date check -->
+    <script>
+        var now = new Date();
+        var date = now.getDate();
+
+        if (date < 16) {
+            document.write("First fifteen days of the month");
+        } else {
+            document.write("Last days of the month" + "<br><br>");
+        }
+        document.write("<br><br>");
+    </script>
+
+    <script>
+        // Q6: Minutes since Jan 1, 1970
+
+        now = new Date(); // variable without declaration
+
+        var minutes = Math.floor(now.getTime() / (1000 * 60));
+
+        document.write("Current Date: " + now + "<br>");
+        document.write("Minutes since Jan 1, 1970: " + minutes + "<br><br>");
+    </script>
+
+    <!-- Q7: AM or PM -->
+    <script>
+        var now = new Date();
+        var hours = now.getHours();
+
+        if (hours < 12) {
+            alert("It's AM");
+        } else {
+            alert("It's PM");
+        }
+    </script>
+
+
+    <!-- Q8: Last day of 2020 -->
+    <script>
+        var laterDate = new Date(2020, 11, 31);
+        document.write(laterDate + "<br><br>");
+    </script>
+
+    <!-- Q9: Days since Ramadan -->
+    <script>
+        var ramadanStart = new Date(2015, 5, 18);
+        var today = new Date();
+        var diffInMs = today - ramadanStart;
+        var diffInDays = Math.floor(diffInMs / (1000 * 60 * 60 * 24));
+        document.write(diffInDays + " days have passed since 1st Ramadan 2015." + "<br><br>");
+
+    </script>
+
+    <!--  Q10: Seconds elapsed -->
+    <!-- <script>
+        var ref = new Date();
+        var start2015 = new Date("Jan 1, 2015");
+
+        var diff = ref - start2015;
+        var seconds = Math.floor(diff / 1000);
+
+        document.write("Seconds since 2015: " + seconds + "<br><br>");
+    </script> -->
+
+
+    <!--  Q11: Add 1 hour -->
+    <script>
+        var now = new Date();
+
+        now.setHours(now.getHours() + 1);
+
+        document.write(now + "<br><br>");
+    </script>
+
+
+    <!-- Q12: 100 years back -->
+    <script>
+        var now = new Date();
+
+        now.setFullYear(now.getFullYear() - 100);
+
+        document.write(now + "<br><br>");
+    </script>
+
+
+    <!-- Q13: Birth year -->
+    <script>
+        var age = +prompt("Enter your age");
+
+        var year = new Date().getFullYear();
+        var birthYear = year - age;
+
+        document.write("Your age is: " + age + "<br>");
+        document.write("Your birth year is: " + birthYear + "<br><br>");
+    </script>
+
+
+    <!-- Q14: Electricity Bill -->
+    <script>
+        var name = "Ali";
+        var month = "March";
+        var units = 350;
+        var perUnit = 20;
+
+        var net = units * perUnit;
+        var late = 500;
+        var gross = net + late;
+
+        document.write("Customer Name: " + name + "<br>");
+        document.write("Month: " + month + "<br>");
+        document.write("Units: " + units + "<br>");
+        document.write("Charges per unit: " + perUnit + "<br><br>");
+
+        document.write("Net Amount: " + net.toFixed(2) + "<br>");
+        document.write("Late Charges: " + late.toFixed(2) + "<br>");
+        document.write("Gross Amount: " + gross.toFixed(2)) + "<br><br>";
+    </script>
+</body>
+
+</html>
