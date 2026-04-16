@@ -8,7 +8,7 @@
 </head>
 
 <body>
-    <!-- date and time -->
+    <!-- Q1 date and time -->
     <script>
         function showDateTime() {
             document.write(new Date() + "<br><br>");
@@ -16,7 +16,7 @@
         showDateTime();
     </script>
 
-    <!-- greet user -->
+    <!-- Q2 greet user -->
     <script>
         function greetUser() {
             var first = prompt("Enter first name");
@@ -26,7 +26,7 @@
         }
         greetUser();
     </script>
-    <!-- add numbers -->
+    <!--Q3  add numbers -->
     <script>
         function addNumbers(a, b) {
             return a + b;
@@ -38,7 +38,7 @@
         document.write("Sum: " + addNumbers(num1, num2) + "<br><br>");
     </script>
 
-    <!-- calculater -->
+    <!-- Q4 calculater -->
     <script>
         function calculator(num1, num2, operator) {
             if (operator === "+") return num1 + num2;
@@ -56,30 +56,33 @@
 
     </script>
 
-    <!-- sqaure -->
+    <!--Q5  sqaure -->
     <script>
         function square(num) {
             return num * num;
         }
 
-        document.write(square(5)+"<br><br>");
+        document.write(square(5) + "<br><br>");
     </script>
 
-    <!-- factorial -->
-    <!-- <script>
-        function factorial(n) {
-            var fact = 1;
-            for (var i = 1; i <= n; i++) {
-                fact *= i;
+    <!-- Q6 factorial -->
+    <script>
+        function factorial(num) {
+            var result = 1;
+
+            for (var i = 1; i <= num; i++) {
+                result = result * i;
             }
-            return fact;
+
+            return result;
         }
 
         var num = +prompt("Enter number");
-        document.write(factorial(num) + "<br><br>");
-    </script> -->
 
-    <!-- count -->
+        document.write("Factorial is " + factorial(num));
+    </script>
+
+    <!-- Q7 count -->
     <script>
         function count(start, end) {
             for (var i = start; i <= end; i++) {
@@ -89,6 +92,126 @@
 
         count(1, 10);
     </script>
+
+
+    <!-- Q9 Rectangle Area -->
+    <script>
+        // Function to calculate area
+        function areaRectangle(width, height) {
+            return width * height;
+        }
+
+
+        // i) Arguments as VALUES
+        var area1 = areaRectangle(5, 10);
+        console.log("Area (values): " + area1);
+
+
+        // ii) Arguments as VARIABLES
+        var w = 7;
+        var h = 4;
+
+        var area2 = areaRectangle(w, h);
+        console.log("Area (variables): " + area2);
+    </script>
+
+    <!-- Q10 Palindrome -->
+    <script>
+        function checkPalindrome(str) {
+
+            var rev = "";
+
+            // reverse string using loop
+            for (var i = str.length - 1; i >= 0; i--) {
+                rev = rev + str[i];
+            }
+
+            if (str === rev) {
+                return "Palindrome";
+            } else {
+                return "Not Palindrome";
+            }
+        }
+
+        var word = prompt("Enter word");
+        document.write(checkPalindrome(word));
+    </script>
+
+    <!-- Q11 Title Case -->
+    <script>
+        function capitalizeWords(str) {
+            var words = str.split(" ");
+            var result = "";
+
+            for (var i = 0; i < words.length; i++) {
+                if (words[i] !== "") {
+                    result += words[i].slice(0, 1).toUpperCase() +
+                        words[i].slice(1).toLowerCase() +
+                        " ";
+                }
+            }
+
+            return result;
+        }
+
+        console.log(capitalizeWords("the quick brown fox"));
+    </script>
+
+    <!-- Q12 Longest Word -->
+    <script>
+        function longest(str) {
+            var words = str.split(" ");
+            var long = "";
+
+            for (var i = 0; i < words.length; i++) {
+                if (words[i].length > long.length) {
+                    long = words[i];
+                }
+            }
+            return long;
+        }
+        document.write(longest("Web Development Tutorial"));
+    </script>
+
+    Q13 Count letter occurrences
+    <script>
+        function countLetter(str, letter) {
+            let count = 0;
+
+            for (let char of str) {
+                if (char === letter) {
+                    count++;
+                }
+            }
+
+            return count;
+        }
+
+        console.log(countLetter("JSResourceS.com", "o"));
+
+    </script>
+
+    <!--  Q14 (Circumference + Area)-->
+
+    <script>
+        function calcCircumference(radius) {
+            var result = 2 * Math.PI * radius;
+            console.log("The circumference is " + result);
+        }
+
+        function calcArea(radius) {
+            var result = Math.PI * radius * radius;
+            console.log("The area is " + result);
+        }
+
+        // function calls
+        calcCircumference(5);
+        calcArea(5);
+    </script>
+
+
+
+
 </body>
 
 </html>

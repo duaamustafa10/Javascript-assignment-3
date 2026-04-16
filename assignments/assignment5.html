@@ -9,9 +9,19 @@
 
 <body>
 
-    <!-- power function-->
+    <!-- Q1 power function-->
+    <script>
+        function power(a, b) {
+            let result = 1;
+            for (let i = 1; i <= b; i++) {
+                result *= a;
+            }
+            return result;
+        }
+        console.log("Power:", power(2, 3)); // 8
+    </script>
 
-    <!-- leap year -->
+    <!-- Q2 leap year -->
     <script>
         function isLeapYear(year) {
             if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
@@ -25,7 +35,63 @@
         isLeapYear(year);
         document.write("<br><br>");
     </script>
-    <!-- Remove vowels -->
+    <!-- Q3 -->
+    <script>
+        function triangleArea(a, b, c) {
+            let S = (a + b + c) / 2;
+
+            let area = Math.sqrt(
+                S * (S - a) * (S - b) * (S - c)
+            );
+
+            return area;
+        }
+
+        console.log("Area:", triangleArea(3, 4, 5));
+
+
+    </script>
+
+    <!-- Q4 -->
+    <script>
+        function average(m1, m2, m3) {
+            return (m1 + m2 + m3) / 3;
+        }
+
+        function percentage(m1, m2, m3) {
+            return ((m1 + m2 + m3) / 300) * 100;
+        }
+
+        function mainFunction() {
+            var m1 = +prompt("Enter marks 1");
+            var m2 = +prompt("Enter marks 2");
+            var m3 = +prompt("Enter marks 3");
+
+            document.write("Average: " + average(m1, m2, m3) + "<br>");
+            document.write("Percentage: " + percentage(m1, m2, m3) + "%" + "<br> <br>");
+        }
+
+        mainFunction();
+    </script>
+
+
+    <!-- Q5 -->
+
+    <script>
+        function customIndexOf(str, char) {
+            for (let i = 0; i < str.length; i++) {
+                if (str[i] === char) {
+                    return i;
+                }
+            }
+            return -1;
+        }
+
+        console.log(customIndexOf("hello", "e")); // 1
+    </script>
+
+
+    <!-- Q6 Remove vowels -->
     <script>
         function removeVowels(sentence) {
             let result = "";
@@ -51,7 +117,7 @@
         removeVowels(text);
     </script>
 
-    <!-- Count vowel pairs -->
+    <!-- Q7 Count vowel pairs -->
     <script>
         function countVowelPairs(text) {
             let count = 0;
@@ -100,7 +166,7 @@
         countVowelPairs(sentence);
     </script>
 
-    <!-- Distance converter -->
+    <!--Q8 Distance converter -->
     <script>
         function toMeters(km) {
             document.write("Meters: " + (km * 1000) + "<br>");
@@ -125,7 +191,7 @@
         toCentimeters(km);
 
     </script>
-    <!-- overtime pay -->
+    <!-- Q9 overtime pay -->
     <script>
         var hours = +prompt("Enter working hours");
 
@@ -139,7 +205,7 @@
         }
     </script>
 
-    <!-- notes -->
+    <!--Q10 notes -->
     <script>
         var amount = +prompt("Enter amount in hundreds");
 
